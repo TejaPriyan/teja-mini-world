@@ -1,0 +1,7 @@
+# Teja Mini World — 2D Pixel & 3D Low-Poly Sandbox City
+
+> A dual-mode browser sandbox city built with Three.js, Canvas 2D, and Vite spanning 600x500 meters across 8 districts with 105 buildings, walk-in shops, drivable vehicles, two-way train rides, interactive GPS map, and 10 built-in mini-games.
+
+- Live URL: https://tejapriyan-mini-world.vercel.app/
+- Repository: https://github.com/TejaPriyan/teja-mini-world
+- Author: Teja Priyan (https://github.com/TejaPriyan)

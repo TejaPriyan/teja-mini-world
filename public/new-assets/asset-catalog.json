@@ -1,0 +1,902 @@
+[
+  {
+    "category": "2D_Assets",
+    "name": "kenney_development-essentials",
+    "files": 22,
+    "formats": {
+      ".png": 19,
+      ".txt": 1,
+      ".url": 2
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_emotes-pack",
+    "files": 534,
+    "formats": {
+      ".url": 2,
+      ".txt": 1,
+      ".png": 513,
+      ".xml": 16,
+      ".svg": 1,
+      ".swf": 1
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_fantasy-ui-borders",
+    "files": 286,
+    "formats": {
+      ".txt": 1,
+      ".png": 282,
+      ".svg": 1,
+      ".url": 2
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_game-icons",
+    "files": 434,
+    "formats": {
+      ".txt": 1,
+      ".png": 425,
+      ".xml": 4,
+      ".ai": 2,
+      ".svg": 2
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_input-prompts-pixel",
+    "files": 823,
+    "formats": {
+      ".txt": 2,
+      ".png": 819,
+      ".url": 2
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_isometric-roads-water",
+    "files": 47,
+    "formats": {
+      ".png": 42,
+      ".jpg": 1,
+      ".txt": 1,
+      ".ai": 1,
+      ".svg": 1,
+      ".swf": 1
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_new-platformer-pack-1.1",
+    "files": 1333,
+    "formats": {
+      ".txt": 1,
+      ".png": 879,
+      ".ogg": 10,
+      ".xml": 8,
+      ".svg": 433,
+      ".url": 2
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_pattern-pack-lines",
+    "files": 192,
+    "formats": {
+      ".txt": 1,
+      ".png": 125,
+      ".xml": 4,
+      ".svg": 60,
+      ".url": 2
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_pattern-pack-pixel",
+    "files": 137,
+    "formats": {
+      ".txt": 2,
+      ".png": 133,
+      ".url": 2
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_pico-8-city",
+    "files": 370,
+    "formats": {
+      ".txt": 2,
+      ".png": 364,
+      ".tmx": 1,
+      ".tsx": 1,
+      ".url": 2
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_pirate-pack",
+    "files": 411,
+    "formats": {
+      ".txt": 2,
+      ".png": 403,
+      ".xml": 2,
+      ".svg": 2,
+      ".swf": 2
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_pixel-platformer-food-expansion",
+    "files": 122,
+    "formats": {
+      ".c3p": 1,
+      ".txt": 3,
+      ".png": 116,
+      ".url": 2
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_pixel-shmup",
+    "files": 155,
+    "formats": {
+      ".txt": 3,
+      ".png": 150,
+      ".url": 2
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_pixel-ui-pack",
+    "files": 40,
+    "formats": {
+      ".png": 36,
+      ".url": 2,
+      ".txt": 2
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_pixel-vehicle-pack",
+    "files": 87,
+    "formats": {
+      ".url": 2,
+      ".txt": 1,
+      ".png": 80,
+      ".xml": 4
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_platformer-art-requests",
+    "files": 104,
+    "formats": {
+      ".txt": 1,
+      ".png": 101,
+      ".svg": 1,
+      ".swf": 1
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_platformer-pack-medieval",
+    "files": 281,
+    "formats": {
+      ".txt": 1,
+      ".png": 274,
+      ".db": 3,
+      ".xml": 1,
+      ".svg": 1,
+      ".swf": 1
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_prototype-textures",
+    "files": 109,
+    "formats": {
+      ".url": 2,
+      ".txt": 1,
+      ".png": 80,
+      ".svg": 13,
+      ".swf": 13
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_retro-textures-fantasy",
+    "files": 122,
+    "formats": {
+      ".txt": 1,
+      ".png": 119,
+      ".url": 2
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_road-textures",
+    "files": 281,
+    "formats": {
+      ".url": 2,
+      ".png": 276,
+      ".svg": 2,
+      ".txt": 1
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_roguelike-modern-city",
+    "files": 1044,
+    "formats": {
+      ".txt": 2,
+      ".png": 1040,
+      ".url": 2
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_roguelike-rpg-pack",
+    "files": 11,
+    "formats": {
+      ".url": 2,
+      ".txt": 2,
+      ".tmx": 2,
+      ".png": 5
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_skyboxes-space",
+    "files": 12,
+    "formats": {
+      ".url": 3,
+      ".txt": 1,
+      ".png": 8
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_space-shooter-extension",
+    "files": 566,
+    "formats": {
+      ".txt": 1,
+      ".png": 561,
+      ".xml": 2,
+      ".svg": 1,
+      ".swf": 1
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_space-shooter-remastered",
+    "files": 314,
+    "formats": {
+      ".png": 301,
+      ".ttf": 2,
+      ".ogg": 7,
+      ".txt": 1,
+      ".xml": 1,
+      ".svg": 1,
+      ".swf": 1
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_tanks",
+    "files": 186,
+    "formats": {
+      ".txt": 1,
+      ".png": 181,
+      ".xml": 2,
+      ".svg": 1,
+      ".swf": 1
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_tiny-battle",
+    "files": 208,
+    "formats": {
+      ".txt": 2,
+      ".png": 202,
+      ".tmx": 1,
+      ".tsx": 1,
+      ".url": 2
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_tiny-factory",
+    "files": 141,
+    "formats": {
+      ".txt": 2,
+      ".url": 3,
+      ".png": 136
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_tiny-farm",
+    "files": 141,
+    "formats": {
+      ".txt": 2,
+      ".url": 3,
+      ".png": 136
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_tiny-town",
+    "files": 141,
+    "formats": {
+      ".txt": 2,
+      ".png": 136,
+      ".url": 3
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_toon-characters",
+    "files": 698,
+    "formats": {
+      ".png": 677,
+      ".xml": 12,
+      ".svg": 6,
+      ".url": 2,
+      ".txt": 1
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_top-down-shooter",
+    "files": 601,
+    "formats": {
+      ".txt": 1,
+      ".png": 587,
+      ".db": 8,
+      ".xml": 1,
+      ".svg": 2,
+      ".swf": 2
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_ui-pack",
+    "files": 1315,
+    "formats": {
+      ".ttf": 2,
+      ".txt": 1,
+      ".png": 870,
+      ".ogg": 6,
+      ".svg": 434,
+      ".url": 2
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_ui-pack-adventure",
+    "files": 393,
+    "formats": {
+      ".txt": 1,
+      ".png": 260,
+      ".xml": 2,
+      ".svg": 128,
+      ".url": 2
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_ui-pack-pixel-adventure",
+    "files": 519,
+    "formats": {
+      ".txt": 3,
+      ".png": 514,
+      ".url": 2
+    }
+  },
+  {
+    "category": "2D_Assets",
+    "name": "kenney_ui-pack-space-expansion",
+    "files": 1117,
+    "formats": {
+      ".ttf": 2,
+      ".txt": 1,
+      ".png": 742,
+      ".svg": 370,
+      ".url": 2
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_3d-road-tiles",
+    "files": 915,
+    "formats": {
+      ".py": 1,
+      ".txt": 2,
+      ".url": 3,
+      ".gltf": 302,
+      ".mtl": 302,
+      ".obj": 302,
+      ".png": 2,
+      ".unitypackage": 1
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_animated-characters-protagonists",
+    "files": 16,
+    "formats": {
+      ".fbx": 4,
+      ".txt": 1,
+      ".png": 5,
+      ".svg": 4,
+      ".url": 2
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_animated-characters-survivors",
+    "files": 17,
+    "formats": {
+      ".fbx": 4,
+      ".txt": 1,
+      ".png": 6,
+      ".svg": 4,
+      ".url": 2
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_blaster-kit_2.1",
+    "files": 211,
+    "formats": {
+      ".txt": 1,
+      ".fbx": 40,
+      ".png": 46,
+      ".glb": 40,
+      ".mtl": 40,
+      ".obj": 40,
+      ".html": 1,
+      ".url": 3
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_blocky-characters_20",
+    "files": 150,
+    "formats": {
+      ".txt": 1,
+      ".fbx": 18,
+      ".png": 73,
+      ".glb": 18,
+      ".mtl": 18,
+      ".obj": 18,
+      ".html": 1,
+      ".url": 3
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_brick-kit",
+    "files": 1490,
+    "formats": {
+      ".txt": 1,
+      ".fbx": 296,
+      ".png": 301,
+      ".glb": 296,
+      ".mtl": 296,
+      ".obj": 296,
+      ".html": 1,
+      ".url": 3
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_car-kit",
+    "files": 259,
+    "formats": {
+      ".txt": 1,
+      ".fbx": 50,
+      ".png": 54,
+      ".glb": 50,
+      ".mtl": 50,
+      ".obj": 50,
+      ".html": 1,
+      ".url": 3
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_city-kit-commercial_2.1",
+    "files": 219,
+    "formats": {
+      ".txt": 1,
+      ".fbx": 41,
+      ".png": 50,
+      ".glb": 41,
+      ".mtl": 41,
+      ".obj": 41,
+      ".html": 1,
+      ".url": 3
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_city-kit-industrial_2.0",
+    "files": 201,
+    "formats": {
+      ".txt": 1,
+      ".fbx": 37,
+      ".png": 48,
+      ".glb": 37,
+      ".mtl": 37,
+      ".obj": 37,
+      ".html": 1,
+      ".url": 3
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_cube-pets_1.0",
+    "files": 129,
+    "formats": {
+      ".txt": 1,
+      ".fbx": 24,
+      ".png": 28,
+      ".glb": 24,
+      ".mtl": 24,
+      ".obj": 24,
+      ".html": 1,
+      ".url": 3
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_food-kit",
+    "files": 1009,
+    "formats": {
+      ".txt": 1,
+      ".fbx": 200,
+      ".png": 204,
+      ".glb": 200,
+      ".mtl": 200,
+      ".obj": 200,
+      ".html": 1,
+      ".url": 3
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_furniture-kit",
+    "files": 1546,
+    "formats": {
+      ".url": 3,
+      ".png": 702,
+      ".txt": 1,
+      ".dae": 140,
+      ".fbx": 140,
+      ".glb": 140,
+      ".mtl": 140,
+      ".obj": 140,
+      ".stl": 140
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_marble-kit",
+    "files": 826,
+    "formats": {
+      ".txt": 1,
+      ".fbx": 162,
+      ".png": 173,
+      ".glb": 162,
+      ".mtl": 162,
+      ".obj": 162,
+      ".html": 1,
+      ".url": 3
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_mini-arcade",
+    "files": 114,
+    "formats": {
+      ".txt": 1,
+      ".fbx": 20,
+      ".png": 29,
+      ".glb": 20,
+      ".mtl": 20,
+      ".obj": 20,
+      ".html": 1,
+      ".url": 3
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_mini-characters",
+    "files": 139,
+    "formats": {
+      ".txt": 1,
+      ".fbx": 26,
+      ".png": 30,
+      ".glb": 26,
+      ".mtl": 26,
+      ".obj": 26,
+      ".html": 1,
+      ".url": 3
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_mini-dungeon",
+    "files": 162,
+    "formats": {
+      ".txt": 1,
+      ".fbx": 30,
+      ".png": 37,
+      ".glb": 30,
+      ".mtl": 30,
+      ".obj": 30,
+      ".html": 1,
+      ".url": 3
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_mini-market",
+    "files": 114,
+    "formats": {
+      ".txt": 1,
+      ".fbx": 20,
+      ".png": 29,
+      ".glb": 20,
+      ".mtl": 20,
+      ".obj": 20,
+      ".html": 1,
+      ".url": 3
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_modular-buildings",
+    "files": 554,
+    "formats": {
+      ".txt": 1,
+      ".fbx": 108,
+      ".png": 117,
+      ".glb": 108,
+      ".mtl": 108,
+      ".obj": 108,
+      ".html": 1,
+      ".url": 3
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_modular-space-kit_1.0",
+    "files": 214,
+    "formats": {
+      ".txt": 1,
+      ".fbx": 40,
+      ".png": 49,
+      ".glb": 40,
+      ".mtl": 40,
+      ".obj": 40,
+      ".html": 1,
+      ".url": 3
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_nature-kit",
+    "files": 3618,
+    "formats": {
+      ".url": 3,
+      ".png": 1640,
+      ".txt": 1,
+      ".dae": 329,
+      ".fbx": 329,
+      ".glb": 329,
+      ".mtl": 329,
+      ".obj": 329,
+      ".stl": 329
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_platformer-kit",
+    "files": 777,
+    "formats": {
+      ".txt": 1,
+      ".fbx": 153,
+      ".png": 160,
+      ".glb": 153,
+      ".mtl": 153,
+      ".obj": 153,
+      ".html": 1,
+      ".url": 3
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_prototype-kit",
+    "files": 740,
+    "formats": {
+      ".txt": 1,
+      ".fbx": 145,
+      ".png": 155,
+      ".glb": 145,
+      ".mtl": 145,
+      ".obj": 145,
+      ".html": 1,
+      ".url": 3
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_racing-kit",
+    "files": 1263,
+    "formats": {
+      ".url": 3,
+      ".png": 587,
+      ".txt": 1,
+      ".dae": 112,
+      ".fbx": 112,
+      ".glb": 112,
+      ".mtl": 112,
+      ".obj": 112,
+      ".stl": 112
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_space-kit",
+    "files": 1694,
+    "formats": {
+      ".url": 3,
+      ".png": 772,
+      ".txt": 1,
+      ".dae": 153,
+      ".fbx": 153,
+      ".glb": 153,
+      ".mtl": 153,
+      ".obj": 153,
+      ".stl": 153
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_train-kit",
+    "files": 527,
+    "formats": {
+      ".txt": 1,
+      ".fbx": 103,
+      ".png": 110,
+      ".glb": 103,
+      ".mtl": 103,
+      ".obj": 103,
+      ".html": 1,
+      ".url": 3
+    }
+  },
+  {
+    "category": "3D_Assets",
+    "name": "kenney_watercraft-pack",
+    "files": 239,
+    "formats": {
+      ".txt": 1,
+      ".fbx": 46,
+      ".png": 50,
+      ".glb": 46,
+      ".mtl": 46,
+      ".obj": 46,
+      ".html": 1,
+      ".url": 3
+    }
+  },
+  {
+    "category": "Audio_Assets",
+    "name": "kenney_casino-audio",
+    "files": 58,
+    "formats": {
+      ".ogg": 55,
+      ".txt": 1,
+      ".url": 2
+    }
+  },
+  {
+    "category": "Audio_Assets",
+    "name": "kenney_digital-audio",
+    "files": 67,
+    "formats": {
+      ".ini": 1,
+      ".ogg": 63,
+      ".txt": 1,
+      ".url": 2
+    }
+  },
+  {
+    "category": "Audio_Assets",
+    "name": "kenney_impact-sounds",
+    "files": 133,
+    "formats": {
+      ".ogg": 130,
+      ".url": 2,
+      ".txt": 1
+    }
+  },
+  {
+    "category": "Audio_Assets",
+    "name": "kenney_interface-sounds",
+    "files": 103,
+    "formats": {
+      ".ogg": 100,
+      ".url": 2,
+      ".txt": 1
+    }
+  },
+  {
+    "category": "Audio_Assets",
+    "name": "kenney_music-jingles",
+    "files": 89,
+    "formats": {
+      ".ogg": 86,
+      ".txt": 1,
+      ".url": 2
+    }
+  },
+  {
+    "category": "Audio_Assets",
+    "name": "kenney_rpg-audio",
+    "files": 55,
+    "formats": {
+      ".ogg": 52,
+      ".txt": 1,
+      ".url": 2
+    }
+  },
+  {
+    "category": "Audio_Assets",
+    "name": "kenney_sci-fi-sounds",
+    "files": 77,
+    "formats": {
+      ".ogg": 73,
+      ".ini": 1,
+      ".url": 2,
+      ".txt": 1
+    }
+  },
+  {
+    "category": "Audio_Assets",
+    "name": "kenney_ui-audio",
+    "files": 55,
+    "formats": {
+      ".ogg": 52,
+      ".txt": 1,
+      ".url": 2
+    }
+  },
+  {
+    "category": "Audio_Assets",
+    "name": "kenney_voiceover-pack",
+    "files": 99,
+    "formats": {
+      ".txt": 2,
+      ".ogg": 95,
+      ".url": 2
+    }
+  },
+  {
+    "category": "Audio_Assets",
+    "name": "kenney_voiceover-pack-fighter",
+    "files": 50,
+    "formats": {
+      ".ogg": 47,
+      ".txt": 1,
+      ".url": 2
+    }
+  }
+]
